@@ -1,4 +1,5 @@
 provider "aws" {
+  default = true
   alias  = "ap"
   region = "ap-south-1"
 }
